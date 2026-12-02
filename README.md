@@ -38,7 +38,7 @@ Total: **16,508** lines of code across **144** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,485 · **Forks**: 128 · **Open issues**: 275 · **Contributors**: 61
+- **Stars**: 3,486 · **Forks**: 129 · **Open issues**: 275 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **16,508** lines of code across **144** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 1 | 0 | 1 | 2 | 4 |
-| 90d | 2026-09-02 | 1 | 3 | 1 | 2 | 2 | 18 |
-| last180d | 2026-06-04 | 3 | 16 | 1 | 8 | 2 | 58 |
-| 360d | 2025-12-06 | 8 | 28 | 1 | 25 | 4 | 105 |
-| last720d | 2024-12-11 | 24 | 83 | 2 | 82 | 17 | 323 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 1 | 0 | 1 | 2 | 4 |
+| 90d | 2026-09-03 | 1 | 3 | 1 | 2 | 2 | 18 |
+| last180d | 2026-06-05 | 3 | 16 | 1 | 8 | 2 | 58 |
+| 360d | 2025-12-07 | 8 | 28 | 1 | 25 | 4 | 105 |
+| last720d | 2024-12-12 | 24 | 82 | 2 | 81 | 17 | 323 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for bacon lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:39:47Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:06:06Z._
