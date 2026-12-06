@@ -14,13 +14,13 @@ x install bacon
 
 ## Code insight
 
-Total: **16,508** lines of code across **144** files in the top 5 languages.
+Total: **16,550** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 12,980 | 252 | 746 | 128 |
 | Json | 1,077 | 0 | 0 | 1 |
-| Css | 898 | 18 | 40 | 3 |
+| Css | 940 | 19 | 42 | 3 |
 | Sh | 602 | 199 | 91 | 10 |
 | JavaScript | 407 | 37 | 33 | 2 |
 
@@ -33,7 +33,7 @@ Total: **16,508** lines of code across **144** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.26.0` (2026-09-26)
-- **Last commit**: 2026-11-02
+- **Last commit**: 2026-12-05
 - **Assets in release**: 1
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **16,508** lines of code across **144** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 172 · **Open PRs**: 2 · **Closed issues**: 241 · **Open issues**: 34 · **Commits**: 783
+- **Releases**: 76 · **Merged PRs**: 172 · **Open PRs**: 2 · **Closed issues**: 241 · **Open issues**: 34 · **Commits**: 784
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 1 | 0 | 1 | 2 | 4 |
-| 90d | 2026-09-06 | 1 | 2 | 1 | 2 | 2 | 18 |
-| last180d | 2026-06-08 | 3 | 16 | 1 | 8 | 2 | 58 |
-| 360d | 2025-12-10 | 8 | 27 | 1 | 21 | 4 | 105 |
-| last720d | 2024-12-15 | 24 | 82 | 2 | 81 | 17 | 319 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-07 | 0 | 1 | 0 | 1 | 2 | 5 |
+| 90d | 2026-09-07 | 1 | 2 | 0 | 2 | 2 | 11 |
+| last180d | 2026-06-09 | 3 | 16 | 1 | 8 | 2 | 59 |
+| 360d | 2025-12-11 | 6 | 27 | 1 | 21 | 4 | 104 |
+| last720d | 2024-12-16 | 23 | 81 | 2 | 81 | 17 | 317 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for bacon lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:55:27Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:46:36Z._
