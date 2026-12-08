@@ -14,7 +14,7 @@ x install bacon
 
 ## Code insight
 
-Total: **16,550** lines of code across **144** files in the top 5 languages.
+Total: **16,583** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **16,550** lines of code across **144** files in the top 5 languages.
 | Json | 1,077 | 0 | 0 | 1 |
 | Css | 940 | 19 | 42 | 3 |
 | Sh | 602 | 199 | 91 | 10 |
-| JavaScript | 407 | 37 | 33 | 2 |
+| JavaScript | 440 | 40 | 35 | 2 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **16,550** lines of code across **144** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.26.0` (2026-09-26)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 3,486 · **Forks**: 129 · **Open issues**: 275 · **Contributors**: 61
+- **Stars**: 3,486 · **Forks**: 130 · **Open issues**: 275 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 172 · **Open PRs**: 2 · **Closed issues**: 241 · **Open issues**: 34 · **Commits**: 784
+- **Releases**: 76 · **Merged PRs**: 172 · **Open PRs**: 3 · **Closed issues**: 241 · **Open issues**: 34 · **Commits**: 785
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-07 | 0 | 1 | 0 | 1 | 2 | 5 |
-| 90d | 2026-09-07 | 1 | 2 | 0 | 2 | 2 | 11 |
-| last180d | 2026-06-09 | 3 | 16 | 1 | 8 | 2 | 59 |
-| 360d | 2025-12-11 | 6 | 27 | 1 | 21 | 4 | 104 |
-| last720d | 2024-12-16 | 23 | 81 | 2 | 81 | 17 | 317 |
+| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-09 | 0 | 1 | 1 | 0 | 2 | 6 |
+| 90d | 2026-09-09 | 1 | 2 | 1 | 2 | 2 | 12 |
+| last180d | 2026-06-11 | 3 | 16 | 2 | 8 | 2 | 60 |
+| 360d | 2025-12-13 | 6 | 27 | 2 | 20 | 4 | 105 |
+| last720d | 2024-12-18 | 23 | 81 | 3 | 80 | 17 | 317 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for bacon lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:46:36Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:49:16Z._
