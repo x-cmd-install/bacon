@@ -33,27 +33,27 @@ Total: **16,583** lines of code across **144** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.26.0` (2026-09-26)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-12
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 3,486 · **Forks**: 130 · **Open issues**: 275 · **Contributors**: 61
+- **Stars**: 3,486 · **Forks**: 131 · **Open issues**: 275 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 172 · **Open PRs**: 3 · **Closed issues**: 241 · **Open issues**: 34 · **Commits**: 785
+- **Releases**: 76 · **Merged PRs**: 173 · **Open PRs**: 3 · **Closed issues**: 242 · **Open issues**: 33 · **Commits**: 786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-12 | 0 | 1 | 1 | 0 | 2 | 6 |
-| 90d | 2026-09-12 | 1 | 2 | 1 | 2 | 2 | 12 |
-| last180d | 2026-06-14 | 3 | 16 | 2 | 8 | 2 | 60 |
-| 360d | 2025-12-16 | 6 | 27 | 2 | 20 | 4 | 105 |
-| last720d | 2024-12-21 | 23 | 81 | 3 | 79 | 17 | 317 |
+| 30d | 2026-11-12 | 0 | 1 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-13 | 0 | 2 | 1 | 0 | 2 | 7 |
+| 90d | 2026-09-13 | 1 | 3 | 1 | 2 | 2 | 13 |
+| last180d | 2026-06-15 | 3 | 17 | 2 | 8 | 2 | 61 |
+| 360d | 2025-12-17 | 6 | 27 | 2 | 18 | 4 | 106 |
+| last720d | 2024-12-22 | 23 | 82 | 3 | 78 | 17 | 318 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for bacon lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:14:39Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:55:16Z._
