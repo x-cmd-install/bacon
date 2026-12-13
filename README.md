@@ -14,11 +14,11 @@ x install bacon
 
 ## Code insight
 
-Total: **16,583** lines of code across **144** files in the top 5 languages.
+Total: **16,689** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,980 | 252 | 746 | 128 |
+| Rust | 13,086 | 252 | 751 | 128 |
 | Json | 1,077 | 0 | 0 | 1 |
 | Css | 940 | 19 | 42 | 3 |
 | Sh | 602 | 199 | 91 | 10 |
@@ -32,9 +32,9 @@ Total: **16,583** lines of code across **144** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v3.26.0` (2026-09-26)
+- **Latest**: `v3.27.0` (2026-12-12)
 - **Last commit**: 2026-12-12
-- **Assets in release**: 1
+- **Assets in release**: 9
 
 ## Popularity
 
@@ -42,24 +42,32 @@ Total: **16,583** lines of code across **144** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 173 · **Open PRs**: 3 · **Closed issues**: 242 · **Open issues**: 33 · **Commits**: 786
+- **Releases**: 77 · **Merged PRs**: 173 · **Open PRs**: 3 · **Closed issues**: 244 · **Open issues**: 31 · **Commits**: 792
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 1 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-13 | 0 | 2 | 1 | 0 | 2 | 7 |
-| 90d | 2026-09-13 | 1 | 3 | 1 | 2 | 2 | 13 |
-| last180d | 2026-06-15 | 3 | 17 | 2 | 8 | 2 | 61 |
-| 360d | 2025-12-17 | 6 | 27 | 2 | 18 | 4 | 106 |
-| last720d | 2024-12-22 | 23 | 82 | 3 | 78 | 17 | 318 |
+| 30d | 2026-11-13 | 1 | 1 | 1 | 0 | 0 | 9 |
+| last60d | 2026-10-14 | 1 | 2 | 1 | 0 | 2 | 11 |
+| 90d | 2026-09-14 | 2 | 3 | 1 | 2 | 2 | 15 |
+| last180d | 2026-06-16 | 4 | 17 | 2 | 8 | 2 | 67 |
+| 360d | 2025-12-18 | 7 | 27 | 2 | 18 | 4 | 111 |
+| last720d | 2024-12-23 | 24 | 82 | 3 | 78 | 17 | 324 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [bacon_3.26.0.zip](https://github.com/Canop/bacon/releases/download/v3.26.0/bacon_3.26.0.zip) | 20.7 MiB | `other` |
+| [bacon-v3.27.0-aarch64-apple-darwin.tar.gz](https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-apple-darwin.tar.gz) | 3.3 MiB | `native/darwin/arm64` |
+| [bacon-v3.27.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-unknown-linux-gnu.tar.gz) | 2.6 MiB | `native/linux/arm64/glibc` |
+| [bacon-v3.27.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-unknown-linux-musl.tar.gz) | 2.6 MiB | `native/linux/arm64/musl` |
+| [bacon-v3.27.0-x86_64-apple-darwin.tar.gz](https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-apple-darwin.tar.gz) | 3.5 MiB | `native/darwin/x64` |
+| [bacon-v3.27.0-x86_64-pc-windows-gnu.zip](https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-pc-windows-gnu.zip) | 3.5 MiB | `native/win/x64` |
+| [bacon-v3.27.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-unknown-linux-gnu.tar.gz) | 2.7 MiB | `native/linux/x64/glibc` |
+| [bacon-v3.27.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-unknown-linux-musl.tar.gz) | 2.8 MiB | `native/linux/x64/musl` |
+| [bacon_3.27.0.zip](https://github.com/Canop/bacon/releases/download/v3.27.0/bacon_3.27.0.zip) | 20.8 MiB | `other` |
+| [sha256sums](https://github.com/Canop/bacon/releases/download/v3.27.0/sha256sums) | 856 B | `other` |
 
 ## Improve this data
 
@@ -70,4 +78,4 @@ Install metadata for bacon lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:55:16Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:49:40Z._
