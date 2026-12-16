@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3440087,
       "digest": "sha256:c9a2106073b5421ace629a1b149a342069e36146cc86aa30e5ed3dfbfa16e3f5",
-      "download_count": 127,
+      "download_count": 142,
       "created_at": "2026-12-12T15:56:51Z",
       "updated_at": "2026-12-12T15:56:53Z",
       "browser_download_url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2689954,
       "digest": "sha256:2d58dfc5fd74b03647fcad1deb696ee74ebcbac9c838fa04a81f56c6bb5014e4",
-      "download_count": 53,
+      "download_count": 59,
       "created_at": "2026-12-12T15:56:51Z",
       "updated_at": "2026-12-12T15:56:52Z",
       "browser_download_url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2703577,
       "digest": "sha256:a8113f7a22a4ce76ee0b5b7626dbd90eca30f9acb12a849ade4347fcb4dfbea6",
-      "download_count": 18,
+      "download_count": 20,
       "created_at": "2026-12-12T15:56:51Z",
       "updated_at": "2026-12-12T15:56:52Z",
       "browser_download_url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-unknown-linux-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3645939,
       "digest": "sha256:1398bacade8963e3fbbb7c48ee12a65504777b5ed6d3aa34f3bac9106a8354e4",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-12T15:56:51Z",
       "updated_at": "2026-12-12T15:56:53Z",
       "browser_download_url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3722404,
       "digest": "sha256:67548183923cc452eefce93b768bf8e624bdd67007eb06a62a8908a7d292a462",
-      "download_count": 60,
+      "download_count": 71,
       "created_at": "2026-12-12T15:56:54Z",
       "updated_at": "2026-12-12T15:56:55Z",
       "browser_download_url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-pc-windows-gnu.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2877476,
       "digest": "sha256:8c79e6817b41c3f48307797654b430afdc5af95581b8f16de5a715f036849c7f",
-      "download_count": 282,
+      "download_count": 322,
       "created_at": "2026-12-12T15:56:51Z",
       "updated_at": "2026-12-12T15:56:53Z",
       "browser_download_url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2887198,
       "digest": "sha256:3450503b6c2e6f11d13d1cad868c4ebf5f95d455204d7305a0e69bb86dd64654",
-      "download_count": 25,
+      "download_count": 31,
       "created_at": "2026-12-12T15:56:53Z",
       "updated_at": "2026-12-12T15:56:54Z",
       "browser_download_url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-unknown-linux-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 21825472,
       "digest": "sha256:1cdf17bff2b72bcf344f4161b3770d522a0fe6a9683f456aa03d7b3e51cc7fea",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-12T15:56:53Z",
       "updated_at": "2026-12-12T15:56:57Z",
       "browser_download_url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon_3.27.0.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 856,
       "digest": "sha256:1d40882a02bf879db8b66b0536a3a36ac849e064b5c3c1146b8900a821dd4746",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-12T15:56:54Z",
       "updated_at": "2026-12-12T15:56:54Z",
       "browser_download_url": "https://github.com/Canop/bacon/releases/download/v3.27.0/sha256sums"
