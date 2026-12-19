@@ -14,11 +14,11 @@ x install bacon
 
 ## Code insight
 
-Total: **16,689** lines of code across **144** files in the top 5 languages.
+Total: **16,702** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,086 | 252 | 751 | 128 |
+| Rust | 13,099 | 252 | 753 | 128 |
 | Json | 1,077 | 0 | 0 | 1 |
 | Css | 940 | 19 | 42 | 3 |
 | Sh | 602 | 199 | 91 | 10 |
@@ -33,27 +33,27 @@ Total: **16,689** lines of code across **144** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.27.0` (2026-12-12)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-18
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 3,487 · **Forks**: 132 · **Open issues**: 275 · **Contributors**: 61
+- **Stars**: 3,487 · **Forks**: 132 · **Open issues**: 275 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 173 · **Open PRs**: 4 · **Closed issues**: 244 · **Open issues**: 31 · **Commits**: 792
+- **Releases**: 77 · **Merged PRs**: 174 · **Open PRs**: 2 · **Closed issues**: 244 · **Open issues**: 31 · **Commits**: 796
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 1 | 2 | 0 | 0 | 9 |
-| last60d | 2026-10-19 | 1 | 2 | 2 | 0 | 1 | 11 |
-| 90d | 2026-09-19 | 2 | 3 | 2 | 1 | 2 | 15 |
-| last180d | 2026-06-21 | 4 | 17 | 3 | 8 | 2 | 67 |
-| 360d | 2025-12-23 | 7 | 27 | 3 | 17 | 4 | 111 |
-| last720d | 2024-12-28 | 23 | 80 | 4 | 75 | 17 | 316 |
+| 30d | 2026-11-19 | 1 | 2 | 0 | 0 | 0 | 13 |
+| last60d | 2026-10-20 | 1 | 3 | 0 | 0 | 0 | 15 |
+| 90d | 2026-09-20 | 2 | 3 | 0 | 1 | 2 | 19 |
+| last180d | 2026-06-22 | 4 | 17 | 1 | 8 | 2 | 71 |
+| 360d | 2025-12-24 | 7 | 28 | 1 | 17 | 4 | 115 |
+| last720d | 2024-12-29 | 23 | 81 | 2 | 75 | 17 | 320 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for bacon lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:27:51Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:16:48Z._
