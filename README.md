@@ -48,12 +48,12 @@ Total: **17,244** lines of code across **148** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 3 | 0 | 1 | 1 | 15 |
-| last60d | 2026-11-02 | 1 | 3 | 0 | 1 | 1 | 15 |
-| 90d | 2026-10-03 | 1 | 4 | 0 | 2 | 3 | 19 |
-| last180d | 2026-07-05 | 4 | 18 | 1 | 9 | 3 | 71 |
-| 360d | 2026-01-06 | 7 | 29 | 1 | 16 | 4 | 108 |
-| last720d | 2025-01-11 | 23 | 75 | 2 | 74 | 18 | 307 |
+| 30d | 2026-12-03 | 1 | 3 | 0 | 1 | 1 | 15 |
+| last60d | 2026-11-03 | 1 | 3 | 0 | 1 | 1 | 15 |
+| 90d | 2026-10-04 | 1 | 4 | 0 | 2 | 3 | 19 |
+| last180d | 2026-07-06 | 4 | 18 | 1 | 9 | 3 | 71 |
+| 360d | 2026-01-07 | 7 | 28 | 1 | 15 | 4 | 108 |
+| last720d | 2025-01-12 | 23 | 75 | 2 | 74 | 18 | 305 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for bacon lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:59:23Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:26:58Z._
